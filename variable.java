@@ -6,7 +6,7 @@ class  variable
         
     public static void main(String[]args)
     {
-         int c=30;
+         int c=30;//local variable
          variable obj=new variable();
          System.out.println(obj.a);
          System.out.println(b);
